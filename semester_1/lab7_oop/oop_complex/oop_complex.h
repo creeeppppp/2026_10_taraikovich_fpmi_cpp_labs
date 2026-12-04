@@ -55,4 +55,4 @@ Complex operator/(const double& lhs, const Complex& rhs);
 Complex operator/(const Complex& lhs, const double& rhs);
 
 std::ostream& operator<<(std::ostream& os, const Complex& z);
-std::istream& operator>>(std::istream& is, const Complex& z);
+std::istream& operator>>(std::istream& is, Complex& z);
