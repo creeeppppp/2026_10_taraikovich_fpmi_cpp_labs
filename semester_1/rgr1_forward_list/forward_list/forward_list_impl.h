@@ -40,7 +40,7 @@ private:
         }
 
         bool operator==(const ForwardListIterator& other) const {
-            // your code goes here
+            return (position_ == other.position_);
         }
 
         bool operator!=(const ForwardListIterator& other) const {
@@ -53,6 +53,10 @@ private:
 
         pointer operator->() {
             return &position_->value_;
+        }
+
+        Node* GetNode() const {
+            return position_;
         }
 
     private:
@@ -90,7 +94,7 @@ public:
     // other methods
 
     // default constructor
-    ForwardList();
+    ForwardList() = default;
 
     // copy constructor
     ForwardList(const ForwardList&);
@@ -148,5 +152,6 @@ public:
                      ConstIterator /*last*/);
 
 private:
-    // your code goes here
+    Node* head_ = nullptr;
+    size_t size_ = 0;
 };
